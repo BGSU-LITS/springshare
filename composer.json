@@ -9,19 +9,19 @@
         }
     ],
     "require": {
-        "php": "^8.2",
-        "cuyz/valinor": "^2.4",
+        "php": "^8.5",
+        "cuyz/valinor": "^2.8",
         "psr/cache": "^3.0",
         "psr/simple-cache": "^3.0",
-        "saloonphp/cache-plugin": "^3.0",
-        "saloonphp/saloon": "^4.0",
-        "symfony/cache": "^7.2"
+        "saloonphp/cache-plugin": "^3.3",
+        "saloonphp/saloon": "^4.5",
+        "symfony/cache": "^8.2"
     },
     "require-dev": {
-        "carthage-software/mago": "^1.28.0",
-        "phpunit/phpunit": "^11",
+        "carthage-software/mago": "^1.66",
+        "phpunit/phpunit": "^13",
         "roave/security-advisories": "dev-master",
-        "symfony/var-dumper": "^7.2"
+        "symfony/var-dumper": "^8.2"
     },
     "autoload": {
         "psr-4": {
